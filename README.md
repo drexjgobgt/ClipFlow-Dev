@@ -1,5 +1,6 @@
-[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/drexjgobgt/badge.svg)](https://hub.xerj.org/contributors/drexjgobgt)
 # ClipFlow
+
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/drexjgobgt/badge.svg)](https://hub.xerj.org/contributors/drexjgobgt)
 
 ClipFlow is an instant replay and gameplay recording utility for Windows 10 and 11. It records your active display into a rolling memory buffer and saves the last 15 to 120 seconds of gameplay to disk with a single hotkey press.
 
